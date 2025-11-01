@@ -1,0 +1,9 @@
+server:
+  port: 8081
+
+resilience4J:
+  timelimiter:
+    instances:
+      timeLimiterForServiceC:
+        timeout-duration: 4s
+        cancel-running-future: true
